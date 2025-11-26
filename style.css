@@ -1,0 +1,39 @@
+body {
+    background: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+.game-board {
+    width: 450px;
+    margin: auto;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    grid-gap: 10px;
+}
+
+.hole {
+    width: 150px;
+    height: 150px;
+    background: #5c3d2e;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: inset 0px 0px 10px #000;
+}
+
+.mole {
+    width: 100px;
+    height: 100px;
+    background: url('https://tse2.mm.bing.net/th/id/OIP.wqvf0LioXv0BHUKVErz2KAAAAA?pid=Api&P=0&h=180'); /* Change mole image here */
+    background-size: cover;
+    position: absolute;
+    bottom: -120px;
+    left: 24px;
+    transition: bottom 0.15s ease-out;
+    cursor: pointer;
+}
+
+.mole.up {
+    bottom: 0px;
+}
